@@ -1,4 +1,4 @@
-var CACHE = 'kroshih-v1';
+var CACHE = 'kroshih-v2';
 var SHELL = ['./', 'index.html', 'app.js', 'style.css', 'manifest.json', 'icons/icon-192.png', 'icons/apple-touch-icon-180.png'];
 
 self.addEventListener('install', function (event) {
